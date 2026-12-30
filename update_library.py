@@ -19,12 +19,22 @@ def parse_zwo(filepath):
         return el.text if el is not None and el.text else default
         
     name = get_text('name', workout_id)
+    author = get_text('author', 'velo-ology')
     description = get_text('description', '')
+    tags = []
+    tags_node = root.find('tags')
+    if tags_node is not None:
+        for tag_el in tags_node.findall('tag'):
+            tag_name = tag_el.attrib.get('name', '').strip()
+            if tag_name:
+                tags.append(tag_name)
     
     workout_data = {
         'id': workout_id,
         'name': name,
+        'author': author,
         'description': description,
+        'tags': tags,
         'segments': []
     }
     
@@ -32,6 +42,8 @@ def parse_zwo(filepath):
     if workout_node is not None:
         for child in workout_node:
             tag = child.tag
+            if tag == 'Cooldown':
+                tag = 'CoolDown'
             def get_attr(attr_name): return child.attrib.get(attr_name)
             def parse_float(val): return float(val) if val else 0.0
             def parse_int(val): return int(val) if val else 0
@@ -118,21 +130,21 @@ def build_library():
         except Exception as e:
             print(f"Failed to update {html_file}: {e}")
 
-    # Auto-bump Service Worker cache version
-    SW_FILE = 'mobile_pwa/sw.js'
-    try:
-        with open(SW_FILE, 'r', encoding='utf-8') as f:
-            sw_content = f.read()
-            
-        # Replace const CACHE_NAME = 'zwo-editor-vX.Y.Z'; or similar with a timestamped version
-        # to guarantee the Service Worker updates and clears old cache.
-        sw_content = re.sub(r"const CACHE_NAME = 'zwo-editor([^']*)';", f"const CACHE_NAME = 'zwo-editor-v1.4-{timestamp}';", sw_content)
-        
-        with open(SW_FILE, 'w', encoding='utf-8') as f:
-            f.write(sw_content)
-        print(f"Updated cache version in {SW_FILE} to force PWA refresh")
-    except Exception as e:
-        print(f"Failed to update {SW_FILE}: {e}")
+    # Auto-bump Service Worker cache versions
+    for sw_file in ('mobile_pwa/sw.js', 'desktop_app/sw.js'):
+        try:
+            with open(sw_file, 'r', encoding='utf-8') as f:
+                sw_content = f.read()
+            sw_content = re.sub(
+                r"const CACHE_NAME = '[^']+';",
+                f"const CACHE_NAME = 'zwo-editor-v1.4-{timestamp}';",
+                sw_content,
+            )
+            with open(sw_file, 'w', encoding='utf-8') as f:
+                f.write(sw_content)
+            print(f"Updated cache version in {sw_file} to force PWA refresh")
+        except Exception as e:
+            print(f"Failed to update {sw_file}: {e}")
 
 if __name__ == "__main__":
     build_library()

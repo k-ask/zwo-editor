@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+    <author>velo-ology</author>
+    <name>EP03前編: 9-5 Build-up 60m (富士ヒル特化)</name>
+    <description>EP03前編動画連動: 早朝60分完結 9分(5-3-1)x5セット 80-120%（S4まで失敗-3W / S5 3分未達維持 / 完遂+5W・最終1分120%は安全弁）</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="Build-up" />
+        <tag name="9-5" />
+        <tag name="FujiHill" />
+        <tag name="velo-ology" />
+        <tag name="60min" />
+    </tags>
+    <workout>
+        <Warmup Duration="600" PowerLow="0.50" PowerHigh="0.70" />
+        <SteadyState Duration="300" Power="0.80" />
+        <SteadyState Duration="180" Power="0.90" />
+        <SteadyState Duration="60" Power="1.00" />
+        <SteadyState Duration="300" Power="0.86" />
+        <SteadyState Duration="180" Power="0.90" />
+        <SteadyState Duration="60" Power="1.05" />
+        <SteadyState Duration="300" Power="0.86" />
+        <SteadyState Duration="180" Power="0.95" />
+        <SteadyState Duration="60" Power="1.10" />
+        <SteadyState Duration="300" Power="0.86" />
+        <SteadyState Duration="180" Power="0.95" />
+        <SteadyState Duration="60" Power="1.15" />
+        <SteadyState Duration="300" Power="0.86" />
+        <SteadyState Duration="180" Power="0.95" />
+        <SteadyState Duration="60" Power="1.20" />
+        <Cooldown Duration="300" PowerLow="0.50" PowerHigh="0.30" />
+    </workout>
+</workout_file>
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+    <author>velo-ology</author>
+    <name>VELO-OLOGY HIDIT 45m</name>
+    <description>Based on Vaccari, Giovanelli &amp; Lazzer (2020), Eur J Appl Physiol 120(11):2397-2405. 45-minute practical decreasing-interval VO2max session maintaining a 3:2 work-to-recovery ratio at 115% / 55% FTP (Set 1: 3m-&gt;30sx3, Set 2: 2m-&gt;30sx5).</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="VO2max" />
+        <tag name="HIDIT" />
+        <tag name="velo-ology" />
+        <tag name="45min" />
+    </tags>
+    <workout>
+        <Warmup Duration="600" PowerLow="0.40" PowerHigh="0.75" />
+        <SteadyState Duration="180" Power="1.15" />
+        <SteadyState Duration="120" Power="0.55" />
+        <SteadyState Duration="120" Power="1.15" />
+        <SteadyState Duration="80" Power="0.55" />
+        <SteadyState Duration="60" Power="1.15" />
+        <SteadyState Duration="40" Power="0.55" />
+        <SteadyState Duration="45" Power="1.15" />
+        <SteadyState Duration="30" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <SteadyState Duration="300" Power="0.50" />
+        <SteadyState Duration="120" Power="1.15" />
+        <SteadyState Duration="80" Power="0.55" />
+        <SteadyState Duration="60" Power="1.15" />
+        <SteadyState Duration="40" Power="0.55" />
+        <SteadyState Duration="45" Power="1.15" />
+        <SteadyState Duration="30" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <SteadyState Duration="30" Power="1.15" />
+        <SteadyState Duration="20" Power="0.55" />
+        <Cooldown Duration="350" PowerLow="0.50" PowerHigh="0.38" />
+    </workout>
+</workout_file>
+

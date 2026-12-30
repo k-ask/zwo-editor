@@ -1,9 +1,9 @@
-const CACHE_NAME = 'zwo-editor-v1.4-1779080602';
+const CACHE_NAME = 'zwo-editor-v1.4-1798609664';
 const ASSETS = [
     './',
     './index.html',
-    './style.css?v=1.3',
-    './editor.js?v=1.3',
+    './style.css?v=1.4',
+    './editor.js?v=1.4',
     './manifest.json',
     'https://cdn.jsdelivr.net/npm/chart.js'
 ];

@@ -42,15 +42,80 @@ header {
 }
 
 header h1 {
-    font-size: 1.2rem;
+    font-size: 1.12rem;
     margin: 0;
     color: var(--accent-color);
+}
+
+.header-top-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.meta-bar {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 2px;
+}
+
+#workoutName {
+    flex: 1;
+    min-width: 0;
+    background: #1f1f1f;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: #fff;
+    padding: 5px 8px;
+    font-size: 0.9rem;
+}
+
+.ftp-box {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: #1f1f1f;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 3px 6px;
+    font-size: 0.8rem;
+    color: #bbb;
+    flex-shrink: 0;
+}
+
+.ftp-box input {
+    width: 48px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 0.88rem;
+    text-align: right;
+    outline: none;
+    font-family: monospace;
 }
 
 .stats {
     display: flex;
     align-items: baseline;
     gap: 10px;
+}
+
+.stat-pill {
+    color: #ccc;
+    font-size: 0.88rem;
+    font-family: monospace;
+}
+
+.undo-btn {
+    background: #2b3a4a;
+    border: 1px solid #4a6b8a;
+}
+
+.undo-btn:disabled {
+    opacity: 0.4;
 }
 
 #totalDuration {
@@ -238,28 +303,38 @@ header h1 {
 }
 
 /* Bottom Bar */
+.toolbar,
 .bottom-bar {
     width: 100%;
     background: #121212;
-    padding: 15px;
+    padding: 10px 8px;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 10px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
     border-top: 1px solid #333;
     flex-shrink: 0;
-    /* Don't shrink */
     z-index: 50;
-    /* Ensure on top */
 }
 
+.tool-btn,
 .bottom-bar button {
-    background: #333;
-    border: none;
+    background: #2d2d2d;
+    border: 1px solid #444;
     color: white;
-    padding: 12px;
+    padding: 10px 4px;
     border-radius: 8px;
-    font-size: 1rem;
+    font-size: 0.86rem;
     font-weight: bold;
+    cursor: pointer;
+}
+
+.primary-tool {
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.danger-tool {
+    color: #ff6666;
 }
 
 /* Modal */

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+    <author>velo-ology</author>
+    <name>EP02: CrissCross long (持続力特化 62m)</name>
+    <description>EP02動画連動 ③持続力特化: (110% 30s + 85% 3m) x6 x2 / Rest 75% 5m</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="SST" />
+        <tag name="Crisscross" />
+        <tag name="velo-ology" />
+        <tag name="62min" />
+    </tags>
+    <workout>
+        <Warmup Duration="300" PowerLow="0.50" PowerHigh="0.60" />
+        <SteadyState Duration="60" Power="0.80" />
+        <SteadyState Duration="30" Power="0.50" />
+        <SteadyState Duration="45" Power="1.00" />
+        <SteadyState Duration="30" Power="0.50" />
+        <SteadyState Duration="30" Power="1.20" />
+        <SteadyState Duration="105" Power="0.50" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="300" Power="0.75" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <SteadyState Duration="30" Power="1.10" />
+        <SteadyState Duration="180" Power="0.85" />
+        <Cooldown Duration="300" PowerLow="0.60" PowerHigh="0.40" />
+    </workout>
+</workout_file>
+

@@ -5,13 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zwift Workout Editor</title>
-    <link rel="stylesheet" href="style.css?v=1.3">
+    <link rel="stylesheet" href="style.css?v=1.4">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <!-- Chart.js for visualization -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation"></script>
-    <script src="workouts.js?t=1779080602"></script>
-    <script src="editor.js" defer></script>
+    <script src="workouts.js?t=1798609664"></script>
+    <script src="editor.js?v=1.4" defer></script>
 </head>
 
 <body>
@@ -23,7 +23,7 @@
                 </div>
                 <div class="logo">
                     <span class="z-icon">Z</span> W O E D I T O R <span
-                        style="font-size:0.8rem; color:#888;">v1.3</span>
+                        style="font-size:0.8rem; color:#888;">v1.4</span>
                     <span
                         style="font-size:0.8rem; color:#888; margin-left:10px; font-weight:normal; letter-spacing:0;">made
                         by</span> <a href="https://www.youtube.com/@velo-ology" target="_blank"
@@ -46,7 +46,10 @@
                 <div class="segments-area">
                     <div class="segments-toolbar" style="display:flex; justify-content:space-between; align-items:center;">
                         <h3>Segments</h3>
-                        <button class="btn-sm" onclick="clearAllSegments()" style="background:#cc4444; color:white; border:none; padding:4px 8px; border-radius:3px; cursor:pointer;" title="Clear all segments">Clear All</button>
+                        <div style="display:flex; gap:6px; align-items:center;">
+                            <button id="undoBtn" class="btn-sm" onclick="undo()" title="Undo (Ctrl+Z / Cmd+Z)" disabled>Undo</button>
+                            <button class="btn-sm" onclick="clearAllSegments()" style="background:#cc4444; color:white; border:none; padding:4px 8px; border-radius:3px; cursor:pointer;" title="Clear all segments">Clear All</button>
+                        </div>
                     </div>
                     <div class="add-buttons">
                         <button class="btn-sm" onclick="addSegment('Warmup')">Warmup</button>
@@ -84,6 +87,14 @@
                         <span class="separator">/</span>
                         <span>TSS</span>
                         <span id="totalTSS" class="highlight">0</span>
+                        <span class="separator">/</span>
+                        <span>IF</span>
+                        <span id="totalIF" class="highlight">0.00</span>
+                        <span class="separator">|</span>
+                        <label for="userFtp" style="color:#aaa; font-size:0.9rem;">My FTP</label>
+                        <input type="number" id="userFtp" min="50" max="600" value="200"
+                            style="width:68px; padding:3px 6px; border-radius:4px; border:1px solid #555; background:#1a1a1a; color:#fff; font-family:monospace; text-align:right;">
+                        <span style="color:#888; font-size:0.85rem;">W</span>
                     </div>
 
                     <div class="panel">
@@ -128,8 +139,6 @@
             </div>
         </div>
     </div>
-
-    <script src="editor.js?v=1.1"></script>
 </body>
 
 </html>
